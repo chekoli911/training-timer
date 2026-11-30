@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-11-30T19:56:44Z",
+  "generated_at": "2026-11-30T20:40:09Z",
   "count": 11570,
   "chunk_size": 100,
   "chunks": [
@@ -8,13 +8,13 @@
       "file": "chunk_001.json",
       "index": 1,
       "count": 100,
-      "bytes": 706027
+      "bytes": 707000
     },
     {
       "file": "chunk_002.json",
       "index": 2,
       "count": 100,
-      "bytes": 734126
+      "bytes": 735660
     },
     {
       "file": "chunk_003.json",
@@ -713,13 +713,13 @@
       "file": "p2p3_chunk_002.json",
       "index": 2,
       "count": 100,
-      "bytes": 1605140
+      "bytes": 1605142
     },
     {
       "file": "p2p3_chunk_003.json",
       "index": 3,
       "count": 33,
-      "bytes": 547749
+      "bytes": 553460
     }
   ],
   "base": "https://raw.githubusercontent.com/chekoli911/training-timer/main/mobi/",
