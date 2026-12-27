@@ -1,6 +1,6 @@
 {
-  "version": 1798368647,
-  "generated_at": "2026-12-27T10:50:47Z",
+  "version": 1798372127,
+  "generated_at": "2026-12-27T11:48:47Z",
   "count": 11796,
   "chunk_size": 100,
   "chunks": [
@@ -8,13 +8,13 @@
       "file": "chunk_001.json",
       "index": 1,
       "count": 100,
-      "bytes": 707690
+      "bytes": 707594
     },
     {
       "file": "chunk_002.json",
       "index": 2,
       "count": 100,
-      "bytes": 722352
+      "bytes": 721976
     },
     {
       "file": "chunk_003.json",
@@ -50,19 +50,19 @@
       "file": "chunk_008.json",
       "index": 8,
       "count": 100,
-      "bytes": 674138
+      "bytes": 674118
     },
     {
       "file": "chunk_009.json",
       "index": 9,
       "count": 100,
-      "bytes": 682304
+      "bytes": 682242
     },
     {
       "file": "chunk_010.json",
       "index": 10,
       "count": 100,
-      "bytes": 696099
+      "bytes": 696098
     },
     {
       "file": "chunk_011.json",
@@ -74,7 +74,7 @@
       "file": "chunk_012.json",
       "index": 12,
       "count": 100,
-      "bytes": 689547
+      "bytes": 689491
     },
     {
       "file": "chunk_013.json",
@@ -98,7 +98,7 @@
       "file": "chunk_016.json",
       "index": 16,
       "count": 100,
-      "bytes": 648365
+      "bytes": 648308
     },
     {
       "file": "chunk_017.json",
@@ -110,607 +110,607 @@
       "file": "chunk_018.json",
       "index": 18,
       "count": 100,
-      "bytes": 693304
+      "bytes": 694082
     },
     {
       "file": "chunk_019.json",
       "index": 19,
       "count": 100,
-      "bytes": 686013
+      "bytes": 685228
     },
     {
       "file": "chunk_020.json",
       "index": 20,
       "count": 100,
-      "bytes": 704802
+      "bytes": 703350
     },
     {
       "file": "chunk_021.json",
       "index": 21,
       "count": 100,
-      "bytes": 700333
+      "bytes": 699757
     },
     {
       "file": "chunk_022.json",
       "index": 22,
       "count": 100,
-      "bytes": 701013
+      "bytes": 701248
     },
     {
       "file": "chunk_023.json",
       "index": 23,
       "count": 100,
-      "bytes": 694373
+      "bytes": 697192
     },
     {
       "file": "chunk_024.json",
       "index": 24,
       "count": 100,
-      "bytes": 682551
+      "bytes": 681668
     },
     {
       "file": "chunk_025.json",
       "index": 25,
       "count": 100,
-      "bytes": 680098
+      "bytes": 679960
     },
     {
       "file": "chunk_026.json",
       "index": 26,
       "count": 100,
-      "bytes": 683475
+      "bytes": 682725
     },
     {
       "file": "chunk_027.json",
       "index": 27,
       "count": 100,
-      "bytes": 695264
+      "bytes": 696090
     },
     {
       "file": "chunk_028.json",
       "index": 28,
       "count": 100,
-      "bytes": 695303
+      "bytes": 693758
     },
     {
       "file": "chunk_029.json",
       "index": 29,
       "count": 100,
-      "bytes": 686039
+      "bytes": 688098
     },
     {
       "file": "chunk_030.json",
       "index": 30,
       "count": 100,
-      "bytes": 690974
+      "bytes": 689812
     },
     {
       "file": "chunk_031.json",
       "index": 31,
       "count": 100,
-      "bytes": 657109
+      "bytes": 656079
     },
     {
       "file": "chunk_032.json",
       "index": 32,
       "count": 100,
-      "bytes": 676700
+      "bytes": 679302
     },
     {
       "file": "chunk_033.json",
       "index": 33,
       "count": 100,
-      "bytes": 685651
+      "bytes": 684573
     },
     {
       "file": "chunk_034.json",
       "index": 34,
       "count": 100,
-      "bytes": 674595
+      "bytes": 673126
     },
     {
       "file": "chunk_035.json",
       "index": 35,
       "count": 100,
-      "bytes": 682457
+      "bytes": 683670
     },
     {
       "file": "chunk_036.json",
       "index": 36,
       "count": 100,
-      "bytes": 668998
+      "bytes": 668195
     },
     {
       "file": "chunk_037.json",
       "index": 37,
       "count": 100,
-      "bytes": 680020
+      "bytes": 680890
     },
     {
       "file": "chunk_038.json",
       "index": 38,
       "count": 100,
-      "bytes": 688118
+      "bytes": 687780
     },
     {
       "file": "chunk_039.json",
       "index": 39,
       "count": 100,
-      "bytes": 684868
+      "bytes": 682836
     },
     {
       "file": "chunk_040.json",
       "index": 40,
       "count": 100,
-      "bytes": 685002
+      "bytes": 688391
     },
     {
       "file": "chunk_041.json",
       "index": 41,
       "count": 100,
-      "bytes": 677362
+      "bytes": 675284
     },
     {
       "file": "chunk_042.json",
       "index": 42,
       "count": 100,
-      "bytes": 672309
+      "bytes": 674106
     },
     {
       "file": "chunk_043.json",
       "index": 43,
       "count": 100,
-      "bytes": 685057
+      "bytes": 684669
     },
     {
       "file": "chunk_044.json",
       "index": 44,
       "count": 100,
-      "bytes": 691087
+      "bytes": 692198
     },
     {
       "file": "chunk_045.json",
       "index": 45,
       "count": 100,
-      "bytes": 683265
+      "bytes": 683228
     },
     {
       "file": "chunk_046.json",
       "index": 46,
       "count": 100,
-      "bytes": 703574
+      "bytes": 703309
     },
     {
       "file": "chunk_047.json",
       "index": 47,
       "count": 100,
-      "bytes": 690893
+      "bytes": 687148
     },
     {
       "file": "chunk_048.json",
       "index": 48,
       "count": 100,
-      "bytes": 702671
+      "bytes": 704658
     },
     {
       "file": "chunk_049.json",
       "index": 49,
       "count": 100,
-      "bytes": 685434
+      "bytes": 685090
     },
     {
       "file": "chunk_050.json",
       "index": 50,
       "count": 100,
-      "bytes": 706661
+      "bytes": 707868
     },
     {
       "file": "chunk_051.json",
       "index": 51,
       "count": 100,
-      "bytes": 698499
+      "bytes": 699606
     },
     {
       "file": "chunk_052.json",
       "index": 52,
       "count": 100,
-      "bytes": 709830
+      "bytes": 707345
     },
     {
       "file": "chunk_053.json",
       "index": 53,
       "count": 100,
-      "bytes": 691098
+      "bytes": 689731
     },
     {
       "file": "chunk_054.json",
       "index": 54,
       "count": 100,
-      "bytes": 688875
+      "bytes": 691939
     },
     {
       "file": "chunk_055.json",
       "index": 55,
       "count": 100,
-      "bytes": 704368
+      "bytes": 702899
     },
     {
       "file": "chunk_056.json",
       "index": 56,
       "count": 100,
-      "bytes": 691050
+      "bytes": 690857
     },
     {
       "file": "chunk_057.json",
       "index": 57,
       "count": 100,
-      "bytes": 690827
+      "bytes": 684910
     },
     {
       "file": "chunk_058.json",
       "index": 58,
       "count": 100,
-      "bytes": 694061
+      "bytes": 704168
     },
     {
       "file": "chunk_059.json",
       "index": 59,
       "count": 100,
-      "bytes": 702802
+      "bytes": 699512
     },
     {
       "file": "chunk_060.json",
       "index": 60,
       "count": 100,
-      "bytes": 684254
+      "bytes": 683984
     },
     {
       "file": "chunk_061.json",
       "index": 61,
       "count": 100,
-      "bytes": 700174
+      "bytes": 703204
     },
     {
       "file": "chunk_062.json",
       "index": 62,
       "count": 100,
-      "bytes": 713576
+      "bytes": 708913
     },
     {
       "file": "chunk_063.json",
       "index": 63,
       "count": 100,
-      "bytes": 705797
+      "bytes": 709567
     },
     {
       "file": "chunk_064.json",
       "index": 64,
       "count": 100,
-      "bytes": 709597
+      "bytes": 709511
     },
     {
       "file": "chunk_065.json",
       "index": 65,
       "count": 100,
-      "bytes": 695793
+      "bytes": 694489
     },
     {
       "file": "chunk_066.json",
       "index": 66,
       "count": 100,
-      "bytes": 689977
+      "bytes": 690231
     },
     {
       "file": "chunk_067.json",
       "index": 67,
       "count": 100,
-      "bytes": 689680
+      "bytes": 692102
     },
     {
       "file": "chunk_068.json",
       "index": 68,
       "count": 100,
-      "bytes": 705030
+      "bytes": 698203
     },
     {
       "file": "chunk_069.json",
       "index": 69,
       "count": 100,
-      "bytes": 701923
+      "bytes": 707774
     },
     {
       "file": "chunk_070.json",
       "index": 70,
       "count": 100,
-      "bytes": 694132
+      "bytes": 692737
     },
     {
       "file": "chunk_071.json",
       "index": 71,
       "count": 100,
-      "bytes": 695385
+      "bytes": 691136
     },
     {
       "file": "chunk_072.json",
       "index": 72,
       "count": 100,
-      "bytes": 663321
+      "bytes": 665785
     },
     {
       "file": "chunk_073.json",
       "index": 73,
       "count": 100,
-      "bytes": 654535
+      "bytes": 650957
     },
     {
       "file": "chunk_074.json",
       "index": 74,
       "count": 100,
-      "bytes": 656973
+      "bytes": 659856
     },
     {
       "file": "chunk_075.json",
       "index": 75,
       "count": 100,
-      "bytes": 660443
+      "bytes": 655497
     },
     {
       "file": "chunk_076.json",
       "index": 76,
       "count": 100,
-      "bytes": 651669
+      "bytes": 650374
     },
     {
       "file": "chunk_077.json",
       "index": 77,
       "count": 100,
-      "bytes": 646269
+      "bytes": 645646
     },
     {
       "file": "chunk_078.json",
       "index": 78,
       "count": 100,
-      "bytes": 659812
+      "bytes": 666606
     },
     {
       "file": "chunk_079.json",
       "index": 79,
       "count": 100,
-      "bytes": 678261
+      "bytes": 677253
     },
     {
       "file": "chunk_080.json",
       "index": 80,
       "count": 100,
-      "bytes": 672744
+      "bytes": 677259
     },
     {
       "file": "chunk_081.json",
       "index": 81,
       "count": 100,
-      "bytes": 684877
+      "bytes": 679836
     },
     {
       "file": "chunk_082.json",
       "index": 82,
       "count": 100,
-      "bytes": 673058
+      "bytes": 676916
     },
     {
       "file": "chunk_083.json",
       "index": 83,
       "count": 100,
-      "bytes": 687542
+      "bytes": 685274
     },
     {
       "file": "chunk_084.json",
       "index": 84,
       "count": 100,
-      "bytes": 675472
+      "bytes": 678859
     },
     {
       "file": "chunk_085.json",
       "index": 85,
       "count": 100,
-      "bytes": 686404
+      "bytes": 684621
     },
     {
       "file": "chunk_086.json",
       "index": 86,
       "count": 100,
-      "bytes": 684743
+      "bytes": 685248
     },
     {
       "file": "chunk_087.json",
       "index": 87,
       "count": 100,
-      "bytes": 679511
+      "bytes": 678535
     },
     {
       "file": "chunk_088.json",
       "index": 88,
       "count": 100,
-      "bytes": 673048
+      "bytes": 672318
     },
     {
       "file": "chunk_089.json",
       "index": 89,
       "count": 100,
-      "bytes": 676106
+      "bytes": 676461
     },
     {
       "file": "chunk_090.json",
       "index": 90,
       "count": 100,
-      "bytes": 665260
+      "bytes": 664818
     },
     {
       "file": "chunk_091.json",
       "index": 91,
       "count": 100,
-      "bytes": 672973
+      "bytes": 674395
     },
     {
       "file": "chunk_092.json",
       "index": 92,
       "count": 100,
-      "bytes": 673305
+      "bytes": 671119
     },
     {
       "file": "chunk_093.json",
       "index": 93,
       "count": 100,
-      "bytes": 672356
+      "bytes": 675621
     },
     {
       "file": "chunk_094.json",
       "index": 94,
       "count": 100,
-      "bytes": 679293
+      "bytes": 679317
     },
     {
       "file": "chunk_095.json",
       "index": 95,
       "count": 100,
-      "bytes": 714764
+      "bytes": 725217
     },
     {
       "file": "chunk_096.json",
       "index": 96,
       "count": 100,
-      "bytes": 744817
+      "bytes": 745199
     },
     {
       "file": "chunk_097.json",
       "index": 97,
       "count": 100,
-      "bytes": 729893
+      "bytes": 730479
     },
     {
       "file": "chunk_098.json",
       "index": 98,
       "count": 100,
-      "bytes": 745969
+      "bytes": 745413
     },
     {
       "file": "chunk_099.json",
       "index": 99,
       "count": 100,
-      "bytes": 732597
+      "bytes": 729452
     },
     {
       "file": "chunk_100.json",
       "index": 100,
       "count": 100,
-      "bytes": 713230
+      "bytes": 710588
     },
     {
       "file": "chunk_101.json",
       "index": 101,
       "count": 100,
-      "bytes": 702650
+      "bytes": 697167
     },
     {
       "file": "chunk_102.json",
       "index": 102,
       "count": 100,
-      "bytes": 696109
+      "bytes": 700881
     },
     {
       "file": "chunk_103.json",
       "index": 103,
       "count": 100,
-      "bytes": 705475
+      "bytes": 706965
     },
     {
       "file": "chunk_104.json",
       "index": 104,
       "count": 100,
-      "bytes": 696049
+      "bytes": 693697
     },
     {
       "file": "chunk_105.json",
       "index": 105,
       "count": 100,
-      "bytes": 685850
+      "bytes": 683938
     },
     {
       "file": "chunk_106.json",
       "index": 106,
       "count": 100,
-      "bytes": 687296
+      "bytes": 687822
     },
     {
       "file": "chunk_107.json",
       "index": 107,
       "count": 100,
-      "bytes": 681577
+      "bytes": 689756
     },
     {
       "file": "chunk_108.json",
       "index": 108,
       "count": 100,
-      "bytes": 692457
+      "bytes": 691686
     },
     {
       "file": "chunk_109.json",
       "index": 109,
       "count": 100,
-      "bytes": 693192
+      "bytes": 689847
     },
     {
       "file": "chunk_110.json",
       "index": 110,
       "count": 100,
-      "bytes": 685123
+      "bytes": 693565
     },
     {
       "file": "chunk_111.json",
       "index": 111,
       "count": 100,
-      "bytes": 702090
+      "bytes": 702437
     },
     {
       "file": "chunk_112.json",
       "index": 112,
       "count": 100,
-      "bytes": 704210
+      "bytes": 707159
     },
     {
       "file": "chunk_113.json",
       "index": 113,
       "count": 100,
-      "bytes": 704256
+      "bytes": 699549
     },
     {
       "file": "chunk_114.json",
       "index": 114,
       "count": 100,
-      "bytes": 703909
+      "bytes": 714600
     },
     {
       "file": "chunk_115.json",
       "index": 115,
       "count": 100,
-      "bytes": 717772
+      "bytes": 712621
     },
     {
       "file": "chunk_116.json",
       "index": 116,
       "count": 100,
-      "bytes": 705094
+      "bytes": 731736
     },
     {
       "file": "chunk_117.json",
       "index": 117,
       "count": 100,
-      "bytes": 690686
+      "bytes": 615854
     },
     {
       "file": "chunk_118.json",
       "index": 118,
       "count": 96,
-      "bytes": 592683
+      "bytes": 610914
     }
   ],
   "p2p3_count": 252,
@@ -719,7 +719,7 @@
       "file": "p2p3_chunk_001.json",
       "index": 1,
       "count": 100,
-      "bytes": 1714177
+      "bytes": 1705955
     },
     {
       "file": "p2p3_chunk_002.json",
